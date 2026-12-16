@@ -5,7 +5,7 @@ Chessboard（自分がつくってみたいアプリの紹介LP）
 - 近所で開催されているアクティビティを探したり、「近所でこんなことをやってみたい！」と声をかけたりできるアプリ「Chessboard」の紹介LP
 
 ## ③アプリのデプロイURL
-https://mariko0921.github.io/my-first-website/kadai00/
+https://mariko0921.github.io/kadai00-chessboard/
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 設定なし
